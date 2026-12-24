@@ -1,4 +1,4 @@
-<title>Privacidad Fito</title>
+<title>Privacidad EntrenaME</title>
 <style>
   :root {
     color-scheme: light;
@@ -109,19 +109,20 @@
 
 <div class="envoltura">
   <header>
-    <span class="marca">Fito</span>
+    <span class="marca">EntrenaME</span>
     <h1>Política de Privacidad</h1>
-    <p class="meta">Última actualización: 28 de septiembre de 2026</p>
+    <p class="meta">Última actualización: 24 de diciembre de 2026</p>
   </header>
 
-  <p>Fito es una aplicación de entrenamiento y nutrición. Para funcionar necesita datos sobre tu cuerpo y tus hábitos, y varios de ellos son <strong>datos de salud</strong>. Este documento explica qué recogemos, por qué, con quién lo compartimos y cómo puedes recuperarlo o borrarlo.</p>
+  <p>EntrenaME es una aplicación de entrenamiento y nutrición. Para funcionar necesita datos sobre tu cuerpo y tus hábitos, y varios de ellos son <strong>datos de salud</strong>. Este documento explica qué recogemos, por qué, con quién lo compartimos y cómo puedes recuperarlo o borrarlo.</p>
 
   <div class="aviso">
-    <p><strong>Fito no es un servicio médico.</strong> No diagnostica, no trata enfermedades y no sustituye a un profesional de la salud. Consulta a un médico antes de empezar cualquier plan de alimentación o entrenamiento, especialmente si tienes una condición previa.</p>
+    <p><strong>EntrenaME no es un servicio médico.</strong> No diagnostica, no trata enfermedades y no sustituye a un profesional de la salud. Consulta a un médico antes de empezar cualquier plan de alimentación o entrenamiento, especialmente si tienes una condición previa.</p>
   </div>
 
   <h2>1. Quién es responsable de tus datos</h2>
-  <p>El responsable del tratamiento es el titular de Fito. Para cualquier asunto relacionado con privacidad puedes escribir a <a href="mailto:alejandro08martinacosta@gmail.com">alejandro08martinacosta@gmail.com</a>.</p>
+  <p>El responsable del tratamiento es <strong>Alejandro Martín Acosta</strong>, persona física, con domicilio en Ecuador, titular de la aplicación EntrenaME. Para cualquier asunto relacionado con privacidad, o para ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad, puedes escribir a <a href="mailto:alejandro08martinacosta@gmail.com">alejandro08martinacosta@gmail.com</a>. Respondemos en un plazo máximo de un mes.</p>
+  <p>Si resides en la Unión Europea y consideras que no hemos atendido tu solicitud correctamente, puedes reclamar ante la autoridad de control de tu país; en España, la <a href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
 
   <h2>2. Qué datos recogemos</h2>
 
@@ -139,6 +140,12 @@
     <li><strong>Memoria del coach:</strong> las recomendaciones que la IA te ha dado, guardadas para poder darles seguimiento.</li>
     <li><strong>Productos escaneados:</strong> los códigos de barras que consultas.</li>
   </ul>
+
+  <h3>Apple Salud (HealthKit)</h3>
+  <p>Si le das permiso, la aplicación <strong>lee</strong> de Apple Salud los siguientes datos, y solo esos: horas de sueño, variabilidad de la frecuencia cardíaca (HRV), frecuencia cardíaca en reposo, frecuencia cardíaca, calorías activas, peso, entrenamientos registrados, pasos, distancia y pisos subidos.</p>
+  <p>La aplicación también puede <strong>escribir</strong> en Apple Salud lo que tú registras en ella: las calorías y macronutrientes de tus comidas y el agua que bebes. Nada más.</p>
+  <p>Estos datos se usan para calcular tu puntuación de recuperación y para que el coach pueda tener en cuenta cómo has dormido y cómo está tu cuerpo. <strong>La variabilidad cardíaca, la frecuencia cardíaca en reposo, las horas de sueño y tu actividad del día pueden formar parte del resumen que enviamos a Anthropic</strong> cuando pides un consejo del coach; más detalle en la sección 4.</p>
+  <p>Conceder este permiso es opcional y la aplicación funciona sin él. Puedes revocarlo en cualquier momento desde <em>Ajustes › Salud › Compartir datos › EntrenaME</em>, sin perder nada de lo que hayas registrado a mano. Los datos de Apple Salud nunca se usan con fines publicitarios ni se venden a nadie, y no se comparten con más terceros que los indicados en la sección 4.</p>
 
   <h3>Cámara</h3>
   <p>La aplicación pide acceso a la cámara para escanear códigos de barras y fotografiar tus comidas. <strong>Las fotos se envían a nuestro proveedor de inteligencia artificial para identificar el alimento y no se almacenan en nuestros servidores</strong> una vez procesado el análisis. No accedemos a tu galería ni a fotos que no tomes dentro de la aplicación.</p>
@@ -172,7 +179,7 @@
       </thead>
       <tbody>
         <tr><td>Supabase</td><td>Base de datos y autenticación</td><td>Todos tus datos, cifrados en tránsito y en reposo</td></tr>
-        <tr><td>Anthropic (Claude)</td><td>Análisis de comidas y consejos del coach</td><td>Fotos de comida y un resumen de tus registros</td></tr>
+        <tr><td>Anthropic (Claude)</td><td>Análisis de comidas y consejos del coach</td><td>Tu nombre de pila, fotos de comida y un resumen de tus registros, que puede incluir datos leídos de Apple Salud (sueño, variabilidad cardíaca, frecuencia cardíaca en reposo y actividad)</td></tr>
         <tr><td>RevenueCat</td><td>Gestión de suscripciones</td><td>Un identificador de usuario y el estado de tu compra</td></tr>
         <tr><td>Open Food Facts</td><td>Base de datos pública de alimentos</td><td>Solo el código de barras consultado</td></tr>
         <tr><td>Apple / Google</td><td>Procesamiento de pagos</td><td>Los datos de pago los gestionan ellos; nosotros nunca los vemos</td></tr>
@@ -182,8 +189,9 @@
 
   <div class="tarjeta">
     <h3>Sobre el uso de inteligencia artificial</h3>
-    <p>Cuando pides un análisis, enviamos a Anthropic un resumen de tus registros (progresión de cargas, sueño, volumen de entrenamiento y adherencia nutricional) junto con tu objetivo. Si usas la función de foto, enviamos también esa imagen.</p>
-    <p>Anthropic procesa estos datos para generar la respuesta y, conforme a sus condiciones para clientes de su API, <strong>no los utiliza para entrenar sus modelos</strong>. Puedes evitar por completo este tratamiento no usando las funciones de coach IA, análisis por foto ni análisis de etiquetas.</p>
+    <p><strong>Antes de enviar nada, la aplicación te pide permiso</strong> en una pantalla que explica qué se envía y a quién. Si eliges «Ahora no», no se envía nada a Anthropic: tu plan se arma con reglas fijas dentro de la aplicación y las funciones de inteligencia artificial quedan apagadas. Puedes cambiar esta decisión cuando quieras en Perfil › Inteligencia artificial.</p>
+    <p>Con tu permiso, enviamos a Anthropic tus datos de perfil (nombre de pila, edad, sexo, peso, altura, objetivo, nivel, actividad y los días y el tiempo que tienes para entrenar) y las molestias que hayas marcado, para generar tu plan de entrenamiento. Cuando pides un análisis, enviamos a Anthropic un resumen de tus registros junto con tu objetivo: progresión de cargas, sueño, volumen de entrenamiento, adherencia nutricional y tu nombre de pila, para que el coach pueda dirigirse a ti. Si has conectado Apple Salud, ese resumen puede incluir además tu variabilidad cardíaca, tu frecuencia cardíaca en reposo y tu actividad del día. Si usas la función de foto, enviamos también esa imagen.</p>
+    <p>Anthropic procesa estos datos para generar la respuesta y, conforme a sus condiciones para clientes de su API, <strong>no los utiliza para entrenar sus modelos</strong>. Puedes evitar por completo este tratamiento eligiendo «Ahora no» cuando la aplicación te pide permiso, o apagándolo después en Perfil.</p>
   </div>
 
   <h2>5. Dónde se guardan y por cuánto tiempo</h2>
@@ -207,12 +215,12 @@
   <p>Ningún sistema es infalible. Si se produjera una brecha que afectara a tus datos, te lo notificaríamos y avisaríamos a la autoridad correspondiente dentro de los plazos legales.</p>
 
   <h2>8. Menores de edad</h2>
-  <p>Fito no está dirigida a menores de 16 años y no recogemos sus datos de forma consciente. Si detectamos una cuenta de un menor, la eliminaremos. Si eres madre, padre o tutor y crees que un menor a tu cargo nos ha facilitado datos, escríbenos y los borraremos.</p>
+  <p>EntrenaME no está dirigida a menores de 16 años y no recogemos sus datos de forma consciente. Si detectamos una cuenta de un menor, la eliminaremos. Si eres madre, padre o tutor y crees que un menor a tu cargo nos ha facilitado datos, escríbenos y los borraremos.</p>
 
   <h2>9. Cambios en esta política</h2>
   <p>Si modificamos esta política, actualizaremos la fecha del encabezado. Cuando el cambio sea sustancial, te lo avisaremos dentro de la aplicación antes de que entre en vigor.</p>
 
   <footer>
-    <p>Fito · <a href="./terminos.html">Términos de Uso</a> · <a href="mailto:alejandro08martinacosta@gmail.com">Contacto</a></p>
+    <p>EntrenaME · <a href="./terminos.html">Términos de Uso</a> · <a href="mailto:alejandro08martinacosta@gmail.com">Contacto</a></p>
   </footer>
 </div>
